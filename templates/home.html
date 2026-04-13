@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction</title>
+</head>
+<body>
+    <form action="{{url_for('predict_data')}}" method="post">
+        <input type="text" name='day' placeholder="day" required="required /">
+        <input type="text" name='month' placeholder="month" required="required /">
+        <input type="text" name='year' placeholder="year" required="required /">
+        <input type="text" name='Temperature' placeholder="temperature" required="required /">
+        <input type="text" name='RH' placeholder="rh" required="required /">
+        <input type="text" name='Ws' placeholder="ws" required="required /">
+        <input type="text" name='Rain' placeholder="rain" required="required /">
+        <input type="text" name='FFMC' placeholder="ffmc" required="required /">
+        <input type="text" name='DMC' placeholder="dmc" required="required /">
+        <input type="text" name='ISI' placeholder="isi" required="required /">
+        <input type="text" name='Classes' placeholder="classes" required="required /">
+        <input type="text" name='Region' placeholder="Region" required="required /">
+
+        <button type="submit" class="btn-primary btn-large btn-block">Predict</button>
+    </form>
+    
+    <h2>Predicted FWI is {{results}}</h2>
+</body>
+</html>
